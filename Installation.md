@@ -1,6 +1,6 @@
 # Installing QT-GEN (sources)
 
-Checkout the Gen 
+TBC.  
 
 # Installing QT-LIB
 
