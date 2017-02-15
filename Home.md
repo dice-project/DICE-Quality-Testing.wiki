@@ -1,1 +1,21 @@
-Welcome to the DICE-Quality-Testing wiki!
+# Introduction
+
+The DICE Quality Testing (QT) tool is a load testing system for Storm-based applications. QT consists of two modules:
+* QT-GEN: a tool to generate input stream data similar, but nevertheless non-identical, to the real stream data supplied to it.
+* QT-LIB: a Java library to inject custom spouts in Apache Storm that are able to replay externally provided traces (or random data) at user-specified rates and data volumes.
+
+# Methodology
+A high-level overview of the QT methodology is given in the figure below:
+
+![DICE-QT Methodology](https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/dice-fg-arch.png)
+
+# Contact
+
+If you notice a bug, want to request a feature, or have a question or feedback, please send an email to the tool maintainer:
+
+## Contact
+[Giuliano Casale](https://github.com/gcasale), Imperial College London: g.casale _AT_ imperial.ac.uk
+
+# Licence
+
+The code is published under the [FreeBSD License](https://github.com/dice-project/DICE-Quality-Testing/blob/master/LICENSE.txt).
