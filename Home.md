@@ -7,7 +7,7 @@ The DICE Quality Testing (QT) tool is a load testing system for Storm-based appl
 # Methodology
 A high-level overview of the QT methodology is given in the figure below:
 
-![DICE-QT Methodology](https://github.com/dice-project/DICE-Enhancement-FG/blob/master/doc/dice-fg-arch.png)
+![DICE-QT Methodology](https://github.com/dice-project/DICE-Quality-Testing/blob/master/methodology.png)
 
 # Contact
 
