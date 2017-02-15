@@ -16,7 +16,7 @@ QT-GEN can be used to generate workloads either from JSON files or from Apache S
 If you notice a bug, want to request a feature, or have a question or feedback, please send an email to the tool maintainer:
 
 ## Contact
-[Giuliano Casale](https://github.com/gcasale), Imperial College London: g.casale _AT_ imperial.ac.uk
+[Giuliano Casale](https://github.com/gcasale) ()Imperial College London), email: g.casale _AT_ imperial.ac.uk
 
 # Licence
 
