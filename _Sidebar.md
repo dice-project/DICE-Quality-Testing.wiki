@@ -1,0 +1,6 @@
+* [Home](https://github.com/dice-project/DICE-Quality-Testing/wiki)
+* [Prerequisites](https://github.com/dice-project/DICE-Quality-Testing/wiki/Prerequisites)
+* [Installation](https://github.com/dice-project/DICE-Quality-Testing/wiki/Installation)
+* [Getting Started](https://github.com/dice-project/DICE-Quality-Testing/wiki/Getting-Started)
+* [Links and References](https://github.com/dice-project/DICE-Quality-Testing/wiki/Links-and-References)
+* [Changelog](https://github.com/dice-project/DICE-Quality-Testing/wiki/Changelog)
