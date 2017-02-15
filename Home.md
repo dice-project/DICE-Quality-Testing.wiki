@@ -9,6 +9,8 @@ A high-level overview of the QT methodology is given in the figure below:
 
 ![DICE-QT Methodology](https://github.com/dice-project/DICE-Quality-Testing/blob/master/doc/methodology.png)
 
+QT-GEN can be used to generate workloads either from JSON files or from Apache Storm logs. The output is saved in a JSON file that is fed to custom spouts provided by QT-LIB for load-testing of an Apache Storm application.
+
 # Contact
 
 If you notice a bug, want to request a feature, or have a question or feedback, please send an email to the tool maintainer:
