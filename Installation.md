@@ -1,6 +1,8 @@
 # Installing QT-LIB
 
-Checkout the project and include _qt-lib-1.0.0-jar-with-dependencies.jar_ in your Java project directories. You are now ready to use the QT library functions.
+Checkout the project and include _qt-lib-1.0.0-jar-with-dependencies.jar_ in your Java classpath. 
+
+You are now ready to use the QT library functions.
 
 # Installing QT-GEN
 
