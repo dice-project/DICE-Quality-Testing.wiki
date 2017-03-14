@@ -8,7 +8,7 @@ Check out the entire repository.
 
 ``svn co https://github.com/dice-project/DICE-Quality-Testing/``
 
-Start MATLAB from the DICE-Quality-Testing golder.
+Start MATLAB from the DICE-Quality-Testing folder.
 
 ``
 cd qt-gen/; addpath(genpath(pwd))
