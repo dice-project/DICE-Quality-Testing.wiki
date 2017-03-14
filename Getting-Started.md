@@ -1,6 +1,19 @@
+# QT-LIB
+
+Sample topologies are provided in the [examples folder](https://github.com/dice-project/DICE-Quality-Testing/tree/master/qt-lib/src/main/java/uk/ic/dice/qt/examples). In particular:
+
+* BasicExclamationTopology.java: a variant of the classic WordCount exclamation topology where QT injects automatically tuples parsed from _test.json_. In the release this is a file integrated in the QT jar file. The change this file, change the JSON file name in the Maven _pom.xml_ file and run 
+``
+mvn package
+``
+to rebuild the topology.
+* ExclamationTopology.java: This is a variant of the BasicExclamationTopology that cyclically increases the QT load until matching a predefined criterion, such as reaching a target bolt capacity as seen from the StormUI or the DICE Monitoring Platform (DMON).
+
 # QT-GEN
 
-An example if provided in both source code and binary distributions.
+An example is provided in both source code and binary distributions. 
+
+In the source code distribution, after adding the qt-gen folders to the path, run:
 ``
 qt_gen_main
 ``
