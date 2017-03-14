@@ -19,4 +19,5 @@ QT-GEN is now ready for use. For an example, run:
 ``
 qt_gen_main
 ``
-The example reads wc2014-100.json and generates the new trace wc2014-generated.json. The number of messages included in the new trace can be defined through the _nMessages _parameter in _qt_config.xml_.
+
+The example reads _wc2014-100.json_ and generates the new trace _wc2014-generated.json_. The number of messages included in the new trace can be defined through the _nMessages_ parameter in _qt_config.xml_.
