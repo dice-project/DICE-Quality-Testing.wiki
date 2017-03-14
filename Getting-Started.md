@@ -2,12 +2,22 @@
 
 Sample topologies are provided in the [examples folder](https://github.com/dice-project/DICE-Quality-Testing/tree/master/qt-lib/src/main/java/uk/ic/dice/qt/examples). In particular:
 
-* BasicExclamationTopology.java: a variant of the classic WordCount exclamation topology where QT injects automatically tuples parsed from _test.json_. In the release this is a file integrated in the QT jar file. The change this file, change the JSON file name in the Maven _pom.xml_ file and run 
+* BasicExclamationTopology.java: a variant of the classic WordCount exclamation topology where QT injects automatically tuples parsed from _test.json_. In the release this is a file integrated in the QT jar file. The change this file, change the JSON file name in the Maven _pom.xml_ file
+* ExclamationTopology.java: This is a variant of the BasicExclamationTopology that cyclically increases the QT load until matching a predefined criterion, such as reaching a target bolt capacity as seen from the StormUI or the DICE Monitoring Platform (DMON).
+
+Run 
 ``
 mvn package
 ``
-to rebuild the topology.
-* ExclamationTopology.java: This is a variant of the BasicExclamationTopology that cyclically increases the QT load until matching a predefined criterion, such as reaching a target bolt capacity as seen from the StormUI or the DICE Monitoring Platform (DMON).
+to build the target topology. This can be submitted to a Storm testbed as usual. The Maven _pom.xml_ file is configured to build by default ExclamationTopology, change
+
+_<mainClass>uk.ic.dice.qt.examples.ExclamationTopology</mainClass>_
+
+to
+
+_<mainClass>uk.ic.dice.qt.examples.BasicExclamationTopology</mainClass>_
+
+to build _BasicExclamationTopology_.
 
 # QT-GEN
 
