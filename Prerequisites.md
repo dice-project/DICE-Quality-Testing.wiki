@@ -4,6 +4,7 @@ QT-GEN binary distribution requirements:
 QT-GEN source distribution:
 * MATLAB 2016a or later.
 * [KPC-Toolbox](http://www.cs.wm.edu/MAPQN/kpctoolbox.html)
+* [JSONlab](https://uk.mathworks.com/matlabcentral/fileexchange/33381-jsonlab--a-toolbox-to-encode-decode-json-files)
 
 QT-LIB:
 * Apache Storm 0.9.3  
