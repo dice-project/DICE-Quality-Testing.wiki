@@ -11,8 +11,7 @@ Check out the entire repository.
 Start MATLAB from the DICE-Quality-Testing golder.
 
 ``
-cd qt-gen/
-addpath(genpath(pwd))
+cd qt-gen/; addpath(genpath(pwd))
 ``
 
 QT-GEN is now ready for use. 
