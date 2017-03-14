@@ -4,7 +4,7 @@ Checkout the project and include [QT-LIB](https://github.com/dice-project/DICE-Q
 
 # Installing QT-GEN
 
-Check out the entire repository. 
+Check out the entire repository. Make sure [KPC-Toolbox](http://www.cs.wm.edu/MAPQN/kpctoolbox.html) and [JSONlab](https://uk.mathworks.com/matlabcentral/fileexchange/33381-jsonlab--a-toolbox-to-encode-decode-json-files) are installed in your MATLAB. 
 
 ``svn co https://github.com/dice-project/DICE-Quality-Testing/``
 
