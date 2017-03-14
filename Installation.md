@@ -4,7 +4,7 @@ Checkout the project and include [QT-LIB](https://github.com/dice-project/DICE-Q
 
 # Installing QT-GEN
 
-Check out the entire repository. Make sure [KPC-Toolbox](http://www.cs.wm.edu/MAPQN/kpctoolbox.html) and [JSONlab](https://uk.mathworks.com/matlabcentral/fileexchange/33381-jsonlab--a-toolbox-to-encode-decode-json-files) are installed in your MATLAB. 
+Check out the entire repository. 
 
 ``svn co https://github.com/dice-project/DICE-Quality-Testing/``
 
@@ -14,5 +14,9 @@ Start MATLAB from the DICE-Quality-Testing folder.
 cd qt-gen/; addpath(genpath(pwd))
 ``
 
-QT-GEN is now ready for use. 
+QT-GEN is now ready for use. For an example, run:
 
+``
+qt_gen_main
+``
+The example reads wc2014-100.json and generates the new trace wc2014-generated.json. The number of messages included in the new trace can be defined through the _nMessages _parameter in _qt_config.xml_.
