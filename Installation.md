@@ -1,6 +1,6 @@
 # Installing QT-LIB
 
-Checkout the project and include [QT-LIB](https://github.com/dice-project/DICE-Quality-Testing/blob/master/qt-lib/target/qt-lib-1.0.0-jar-with-dependencies.jar) in your Java project directories. You are now ready to use the QT library functions.
+Checkout the project and include qt-lib-1.0.0-jar-with-dependencies.jar in your Java project directories. You are now ready to use the QT library functions.
 
 # Installing QT-GEN
 
