@@ -1,7 +1,6 @@
 # QT-GEN
 
-For an example, run:
-
+An example if provided in both source code and binary distributions.
 ``
 qt_gen_main
 ``
