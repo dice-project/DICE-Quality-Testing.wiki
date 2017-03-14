@@ -1,7 +1,7 @@
 # QT-GEN binary distribution:
 * The royalty free [MATLAB Runtime (MCR)](http://uk.mathworks.com/products/compiler/mcr/) for MATLAB 2016a.
 
-# QT-GEN source distribution:
+# QT-GEN source code distribution:
 * MATLAB 2016a or later.
 
 # QT-LIB:
