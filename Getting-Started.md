@@ -11,11 +11,11 @@ mvn package
 ``
 to build the target topology. This can be submitted to a Storm testbed as usual. The Maven _pom.xml_ file is configured to build by default ExclamationTopology, change
 
-_<mainClass>uk.ic.dice.qt.examples.ExclamationTopology</mainClass>_
+_uk.ic.dice.qt.examples.ExclamationTopology_
 
-to
+inside _pom.xml_ to
 
-_<mainClass>uk.ic.dice.qt.examples.BasicExclamationTopology</mainClass>_
+_uk.ic.dice.qt.examples.BasicExclamationTopology_
 
 to build _BasicExclamationTopology_.
 
