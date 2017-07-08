@@ -1,11 +1,14 @@
 # Installing QT-LIB
 
 You can automatically retrieve the JAR from Maven Central. You will need to add this dependency to your _pom.xml_ file:
+
+``
 <dependency>
     <groupId>com.github.dice-project</groupId>
     <artifactId>qt-lib</artifactId>
     <version>1.0.0</version>
 </dependency>
+``
 
 Alternatively, checkout the project and include _qt-lib-1.0.0-jar-with-dependencies.jar_ in your Java classpath. 
 
