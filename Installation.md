@@ -1,4 +1,4 @@
-# Installing QT-LIB
+# Getting started with QT-LIB
 
 You can automatically retrieve the JAR from Maven Central. You will need to add this dependency to your _pom.xml_ file:
 
